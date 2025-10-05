@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap"
+    rel="stylesheet">
+  <title>Frontend Mentor | Blog preview card</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    body {
+      margin: 0px;
+      background-color: hsl(47, 88%, 63%);
+    }
+
+    .card {
+      max-width: 320px;
+      margin: 40px auto;
+      border-radius: 20px;
+      font-family: 'Figtree', sans-serif;
+      display: flex;
+      flex-direction: column;
+      background-color: hsl(0, 0%, 100%);
+      border: 1px solid black;
+      box-shadow:  10px 10px black;
+    }
+
+    .card__image {
+      border-radius: 10px;
+      border-top-right-radius: 10px;
+      width: 280px;
+      margin: 20px 20px;
+    }
+
+    .card__content {
+      padding: 0px 20px 20px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .card__title {
+      font-size: 12px;
+      font-weight: 5800;
+      color: black;
+      background-color: hsl(47, 88%, 63%);
+      max-width: 50px;
+      margin: 0px;
+      padding: 5px 10px
+    }
+
+    .card__text {
+      font-size: 12px;
+      font-weight: 800;
+      color: hsl(240, 6%, 50%);
+
+      line-height: 1.5;
+      margin: 0px;
+    }
+    .card__subtitle {
+      font-size: 18px;
+      font-weight: 800;
+      color: black;
+      margin: 0px;
+    }
+    .card__para {
+      font-size: 14px;
+      font-weight: 700;
+      color: hsl(240, 6%, 50%);
+      line-height: 1.5;
+      margin: 0px;
+    }
+
+    .card__author {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-top: 10px;
+    }
+    .card__author--image {
+      width: 40px;
+      border-radius: 50%;
+    }
+    .card__author--name {
+      font-size: 14px;
+      font-weight: 800;
+      color: black;
+      margin: 0px;
+    }
+    @media (min-width: 375px) {
+      .card {
+        flex-direction: column;
+        max-width: 370px;
+    ;
+      }
+      .card__image {
+        width: 350px;
+        height: 100%;
+        border-radius: 20px;
+        margin: 10px;
+      }
+      .card__content {
+        padding: 30px 30px;
+        justify-content: center;
+        gap: 20px;
+      }
+      .card__title {
+        font-size: 14px;
+        max-width: 70px;
+      }
+      .card__text {
+        font-size: 14px;
+      }
+      .card__subtitle {
+        font-size: 24px;
+      }
+      .card__para {
+        font-size: 16px;
+      }
+      .card__author--name {
+        font-size: 16px;
+      }
+      
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <section class="card">
+      <img src="./assets/images/illustration-article.svg" alt="drawers" class="card__image">
+      <div class="card__content">
+        <h1 class="card__title">Learning</h1>
+        <p class="card__text">Published 28 Jun 2020</p>
+        <h2 class="card__subtitle">HTML & CSS foundations</h2>
+        <p class="card__para">These languages are the backbone of every website ,defining structure ,content and presentation.</p>
+        <div class="card__author">
+          <img src="./assets/images/image-avatar.webp" alt="author" class="card__author--image">
+          <p class="card__author--name">Greg Hooper</p>
+        </div>
+      </div>
+  </main>
+</body>
+
+</html>
